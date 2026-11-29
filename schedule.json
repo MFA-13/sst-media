@@ -140,7 +140,7 @@
    "spec": "specs/week2/j04_fuel.json",
    "date": "2026-11-28",
    "time": "18:30",
-   "status": "queued",
+   "status": "posted",
    "approved_by": "Thumbs-up reaction to the pictured corrected fuel carousel ask (Mason, phone DM, 2026-11-26 18:56 MST / 15:56 HST; verified and recorded by Instinct on request row https://app.notion.com/p/42469a9b1cb981748ffdc559a81c68a4). Covers renders at ff88998, Sat Nov 28 18:30 HST, IG + FB, existing caption unchanged.",
    "hold": null,
    "buffer_post_ids": {
@@ -154,7 +154,8 @@
    "revision_note": "2026-11-26 09:47 HST: source correction from Instinct main applied (HPR Nov 12 2026 lag cite, ECRC wording). Re-sent for approval.",
    "approved_commit": "ff8899857d4a2e52b0b6f7f56c5dd71bed800b46",
    "queued_images_commit": "e3ae118cb0a346ee81963055eb1c3ac6e7543071",
-   "queued_note": "2026-11-26 21:42 HST: final renders byte-identical to approved drafts (spec unchanged since ff88998); scheduled Sat 2026-11-28 18:30 HST, IG + FB."
+   "queued_note": "2026-11-26 21:42 HST: final renders byte-identical to approved drafts (spec unchanged since ff88998); scheduled Sat 2026-11-28 18:30 HST, IG + FB.",
+   "posted_at": "2026-11-28 18:30 HST (Buffer: FB sent 18:30:29, IG sent 18:31:07)"
   },
   {
    "id": "w2_n01_32club",
