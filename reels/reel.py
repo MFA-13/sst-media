@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "renderer"))
-from render import day_chart_svg, stack_chart_svg, floor_chart_svg, flow_chart_svg, faucet_svg, _split_accent  # noqa: E402
+from render import day_chart_svg, stack_chart_svg, floor_chart_svg, flow_chart_svg, faucet_svg, drive_svg, _split_accent  # noqa: E402
 
 FPS = 30
 W, H = 1080, 1920
@@ -85,6 +85,11 @@ def build(spec):
         if i in rc.get("skip", []):
             continue
         s = dict(s)
+        for k, v in rc.get("edit", {}).get(str(i), {}).items():
+            if k == "chart":
+                s["chart"] = {**s["chart"], **v}
+            else:
+                s[k] = v
         if i in rc.get("nosub", []):
             s.pop("sub", None)
         slides.append(s)
@@ -109,7 +114,8 @@ def build(spec):
             if s.get("sub"):
                 inner += f'<div class="text">{_split_accent(s["sub"])}</div>'
             if s.get("illo"):
-                inner += f'<div class="text">{faucet_svg(s["illo"])}</div>'
+                ill = drive_svg(s["illo"]) if s["illo"] in ("speedo", "odo") else faucet_svg(s["illo"])
+                inner += f'<div class="text">{ill}</div>'
             dur = min(6.0, max(2.6, (nwords(s["text"]) + nwords(s.get("sub"))) / 4.2 + 1.0))
             html.append(f'<div class="scene" id="{sid}">{bg}<div class="box">{inner}</div></div>')
         elif k == "stat":
@@ -187,7 +193,7 @@ function setT(t) {{
       rise(sub, ease(seg(lt, .4 + s.words.length*.12 + .5, .4 + s.words.length*.12 + 1.0)));
     }} else if (s.kind === 'big') {{
       rise(s.el.querySelector('.big'), pin, 40);
-      rise(sub, ease(seg(lt, 1.1, 1.6)));
+      s.el.querySelectorAll('.text').forEach((el, k) => rise(el, ease(seg(lt, 1.1 + 0.6*k, 1.6 + 0.6*k))));
     }} else if (s.kind === 'stat') {{
       const p = ease(seg(lt, .2, 1.3));
       if (s.st) s.num.textContent = fmt(s.st, s.st.val * p);
@@ -262,8 +268,11 @@ def main():
             pg.screenshot(path=str(frames / f"{i:05d}.jpg"), type="jpeg", quality=92)
         br.close()
     out = out_dir / f"{spec['id']}_reel.mp4"
+    music = ROOT / "audio/music/sst_bed_v1.wav"
+    audio_in = ["-stream_loop", "-1", "-i", str(music)] if music.exists() else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+    afilt = ["-af", f"volume=0.55,afade=t=in:d=0.8,afade=t=out:st={max(0, total - 2.0):.2f}:d=2.0"] if music.exists() else []
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),
-                    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+                    *audio_in, *afilt, "-shortest", "-t", f"{total:.2f}",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-movflags", "+faststart", str(out)], check=True)
     print(out, f"{total:.1f}s")

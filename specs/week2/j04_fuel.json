@@ -84,5 +84,15 @@
    ],
    "note": "Not affiliated with Hawaiian Electric or any government agency."
   }
- ]
+ ],
+ "reel": {
+  "skip": [
+   3
+  ],
+  "nosub": [
+   1,
+   4
+  ],
+  "note": "Reel cut: skips 'why it changes' slide, drops long subs; numbers/sources on sources card."
+ }
 }

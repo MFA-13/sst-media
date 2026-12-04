@@ -50,7 +50,7 @@ body { width:1080px; height:1920px; background:#14213D; font-family:Inter, sans-
     <svg id="ch" width="900" height="620" viewBox="0 0 900 620"></svg>
     <div class="legend"><span id="lg1"><i style="width:44px;height:10px;border-radius:5px;background:#F2B134"></i>Solar output</span><span id="lg2"><i style="width:44px;height:10px;border-radius:5px;background:#F6F1E7"></i>Typical home use</span></div>
   </div>
-  <div id="c1" class="abs cap" style="opacity:0">Midday, solar you send to the grid earns <span class="accent">13.5¢</span> per kWh.</div>
+  <div id="c1" class="abs cap" style="opacity:0">On Smart Export, solar you send to the grid midday earns <span class="accent">13.5¢</span> per kWh.</div>
   <div id="c2" class="abs cap" style="opacity:0">5–9pm it earns <span class="accent">32.9¢</span>.<br>About 2½× the midday rate.</div>
 </div>
 <div id="s3" class="abs big" style="opacity:0"><div id="s3a">So the real question isn’t “how much do my panels make?”</div><div id="s3b" class="sub accent" style="opacity:0">It’s how much of it you use, and when.</div></div>
@@ -156,7 +156,8 @@ with sync_playwright() as p:
 out_dir.mkdir(parents=True, exist_ok=True)
 out = out_dir / "w1_c01_5to9_reel.mp4"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%05d.jpg"),
-                "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+                "-stream_loop", "-1", "-i", str(ROOT / "audio/music/sst_bed_v1.wav"),
+                "-af", f"volume=0.55,afade=t=in:d=0.8,afade=t=out:st={DUR - 2.0}:d=2.0", "-shortest", "-t", str(DUR),
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-movflags", "+faststart", str(out)], check=True)
 print(out)
