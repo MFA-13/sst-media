@@ -222,6 +222,78 @@
    "hold": "Not drafted yet (marketing chat). Battery cost research done.",
    "buffer_post_ids": {},
    "approval_request_row": null
+  },
+  {
+   "id": "r_c01_5to9",
+   "format": "reel",
+   "from": "w1_c01_5to9",
+   "video": "rendered/reels/w1_c01_5to9_reel.mp4",
+   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "status": "queued",
+   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+   "buffer": {
+    "instagram": "6b1224bcbc85def9b19d288a",
+    "facebook": "6b1224bc87adb08dd0b77cce"
+   }
+  },
+  {
+   "id": "r_c05_minbill",
+   "format": "reel",
+   "from": "w1_c05_minbill",
+   "video": "rendered/reels/w1_c05_minbill_reel.mp4",
+   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "status": "queued",
+   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+   "buffer": {
+    "instagram": "6b1224d25d26d3b54cf74714",
+    "facebook": "6b1224d3714919c4a85d343d"
+   }
+  },
+  {
+   "id": "r_j02_kwkwh",
+   "format": "reel",
+   "from": "w1_j02_kwkwh",
+   "video": "rendered/reels/w1_j02_kwkwh_reel.mp4",
+   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "status": "queued",
+   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+   "buffer": {
+    "instagram": "6b1224d45d26d3b54cf7475e",
+    "facebook": "6b1224d4714919c4a85d3481"
+   }
+  },
+  {
+   "id": "r_c03_billguess",
+   "format": "reel",
+   "from": "w1_c03_billguess",
+   "video": "rendered/reels/w1_c03_billguess_reel.mp4",
+   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "status": "queued",
+   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+   "buffer": {
+    "instagram": "6b1224d55d26d3b54cf747a7",
+    "facebook": "6b1224d65d26d3b54cf747db"
+   }
+  },
+  {
+   "id": "r_j04_fuel",
+   "format": "reel",
+   "from": "w2_j04_fuel",
+   "video": "rendered/reels/w2_j04_fuel_reel.mp4",
+   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "status": "approved",
+   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+   "hold": "Marketing chat queues this Reel itself once Buffer has free slots (posting worker: do not queue Reels)."
   }
  ]
 }
