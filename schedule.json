@@ -231,11 +231,15 @@
    "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
    "date": "2026-12-04",
    "time": "18:30",
-   "status": "queued",
+   "status": "posted",
    "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
    "buffer": {
     "instagram": "6b1224bcbc85def9b19d288a",
     "facebook": "6b1224bc87adb08dd0b77cce"
+   },
+   "sent": {
+    "instagram": "2026-12-05T04:31:27Z",
+    "facebook": "2026-12-05T04:30:38Z"
    }
   },
   {
