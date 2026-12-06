@@ -250,11 +250,15 @@
    "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
    "date": "2026-12-05",
    "time": "18:30",
-   "status": "queued",
+   "status": "posted",
    "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
    "buffer": {
     "instagram": "6b1224d25d26d3b54cf74714",
     "facebook": "6b1224d3714919c4a85d343d"
+   },
+   "sent": {
+    "instagram": "2026-12-06T04:31:02Z",
+    "facebook": "2026-12-06T04:30:33Z"
    }
   },
   {
@@ -295,9 +299,12 @@
    "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
    "date": "2026-12-08",
    "time": "18:30",
-   "status": "approved",
+   "status": "queued",
    "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "hold": "Marketing chat queues this Reel itself once Buffer has free slots (posting worker: do not queue Reels)."
+   "buffer": {
+    "instagram": "6b14ec0f917a597feb8c8362",
+    "facebook": "6b14ec0f6f7991d6c5139f03"
+   }
   }
  ]
 }
