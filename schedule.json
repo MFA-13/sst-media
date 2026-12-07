@@ -269,12 +269,13 @@
    "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
    "date": "2026-12-06",
    "time": "18:30",
-   "status": "queued",
+   "status": "posted",
    "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
    "buffer": {
     "instagram": "6b1224d45d26d3b54cf7475e",
     "facebook": "6b1224d4714919c4a85d3481"
-   }
+   },
+   "posted_at": "2026-12-06 18:30 HST (Buffer: FB sent 18:30:43, IG sent 18:31:27)"
   },
   {
    "id": "r_c03_billguess",
