@@ -1,312 +1,313 @@
 {
- "timezone": "Pacific/Honolulu",
- "buffer": {
-  "organization_id": "6afffbc0ec5a90c1758c0221",
-  "channels": {
-   "instagram": "6afffda3ece6dfde5f2e460d",
-   "facebook": "6afffcddece6dfde5f2e4170"
-  }
- },
- "image_url_base": "https://raw.githubusercontent.com/MFA-13/sst-media/main/",
- "posts": [
-  {
-   "id": "w1_c01_5to9",
-   "spec": "specs/week1/c01_5to9.json",
-   "date": "2026-11-21",
-   "time": "11:30",
-   "status": "posted",
-   "approved_by": "\"c01 approved.\" (Mason, canvas comment in the marketing chat, 2026-11-21 00:04 HST)",
-   "hold": null,
-   "buffer_post_ids": {
-    "instagram": "6b016ccdd9cbb430a1392aa7",
-    "facebook": "6b016cd65e993799d86c1a6d"
-   },
-   "approval_request_row": null,
-   "superseded_requests": [
-    "https://app.notion.com/p/41e69a9b1cb981b5868fee233aa8f876"
-   ],
-   "posted_at": "2026-11-21 11:30 HST (Buffer: IG + FB sent)"
+  "timezone": "Pacific/Honolulu",
+  "buffer": {
+    "organization_id": "6afffbc0ec5a90c1758c0221",
+    "channels": {
+      "instagram": "6afffda3ece6dfde5f2e460d",
+      "facebook": "6afffcddece6dfde5f2e4170"
+    }
   },
-  {
-   "id": "w1_c02_door",
-   "spec": "specs/week1/c02_door.json",
-   "date": "2026-11-22",
-   "time": "18:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Waiting on hook photo from Instinct (optional; Mason wants it).",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w1_c05_minbill",
-   "spec": "specs/week1/c05_minbill.json",
-   "date": "2026-11-23",
-   "time": "11:30",
-   "status": "posted",
-   "approved_by": "\"Get rid of “exceptions exist” sentence, and then it’s confirmed.\" + \"Good caption\" (Mason, texts to Instinct recorded on request row, 2026-11-22 02:26 HST). Edit applied 2026-11-22 09:50 HST: slide 6 sub now only \"Size for your usage and your program, not a zero-bill promise.\" No other changes.",
-   "hold": null,
-   "buffer_post_ids": {
-    "instagram": "6b0345d5d864a01105ee0b68",
-    "facebook": "6b0345d5c72676f5e955edf2"
-   },
-   "approval_request_row": null,
-   "superseded_requests": [
-    "https://app.notion.com/p/41f69a9b1cb9812289a1e8dd4a5fa41e",
-    "https://app.notion.com/p/41f69a9b1cb98193aca0fefa61fb9992",
-    "https://app.notion.com/p/42069a9b1cb981a6b3affc9d03856d20"
-   ],
-   "queued_images_commit": "40992144e12419dcf1ccd9db79e4401e0d2d0e65",
-   "posted_at": "2026-11-23 11:30 HST (Buffer: IG + FB sent)"
-  },
-  {
-   "id": "w1_c04_battery",
-   "spec": "specs/week1/c04_battery.json",
-   "date": "2026-11-24",
-   "time": "18:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "NOT APPROVED (Mason, Nov 22 10:07 HST, recorded by Instinct on request row). Needs sourced revisions before a new approval request: slide 4 explicit Rule 33/BYOD Plus monthly-credit math + NEM vs NEM Plus eligibility from official text; slide 5 house-first vs grid-first claim verified against official Rule 33 text; slide 6 plainer wording. Row handed to the manager (Hand to Claude). Clear this hold only once the spec is revised with sources.",
-   "buffer_post_ids": {},
-   "approval_request_row": null,
-   "superseded_requests": [
-    "https://app.notion.com/p/42069a9b1cb98162972de7742ffc3d5b",
-    "https://app.notion.com/p/42069a9b1cb981d58653cfd27ec38e74"
-   ]
-  },
-  {
-   "id": "w1_j01_trueup",
-   "spec": "specs/week1/j01_trueup.json",
-   "date": "2026-11-25",
-   "time": "11:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Held before reaching Mason (Instinct main, Nov 22 16:56 HST, on request row): needs an official-source check of the hook's credit-expiry claim and slide 4's reset against program scope (export vs battery/BYOD Plus credit banks), plus annual timing / reconciliation bill credit. Handed to the manager (Hand to Claude). NOT approved. Clear only once the spec is checked/revised with official sources; then send a fresh approval request.",
-   "buffer_post_ids": {},
-   "approval_request_row": null,
-   "superseded_requests": [
-    "https://app.notion.com/p/42169a9b1cb981c0afd9d4c4661de5a6"
-   ]
-  },
-  {
-   "id": "w1_j02_kwkwh",
-   "spec": "specs/week1/j02_kwkwh.json",
-   "date": "2026-11-26",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "\"Both of those posts look good, and they're approved. Yeah. Get them scheduled and posted up.\" (Mason, marketing chat, 2026-11-25 13:46 MST) + \"Good to go.\" (Mason, phone DM to Instinct, 2026-11-26 16:16 HST, re-confirming the 8048c66 driving version for Thu 18:30; recorded on request row)",
-   "hold": null,
-   "buffer_post_ids": {},
-   "approval_request_row": "https://app.notion.com/p/42269a9b1cb9819ab8b3cecca98713fd",
-   "superseded_requests": [
-    "https://app.notion.com/p/42269a9b1cb981b99aefcaf3916c7fcb"
-   ],
-   "revision_note": "2026-11-24 09:41 HST: Mason asked for faucet change (not approved). Slide 2 sub + illo label revised; slide 4 scoped to home bill. Re-sent for approval.",
-   "buffer": {
-    "instagram": "6b074970209be591e2df6943",
-    "facebook": "6b074971b39ac731b6fc990d"
-   },
-   "posted_at": "2026-11-26 18:30 HST (Buffer: FB sent 18:30:19, IG sent 18:31:03)"
-  },
-  {
-   "id": "w1_c03_billguess",
-   "spec": "specs/week1/c03_billguess.json",
-   "date": "2026-11-27",
-   "time": "11:30",
-   "status": "posted",
-   "approved_by": "\"Both of those posts look good, and they're approved. Yeah. Get them scheduled and posted up.\" (Mason, marketing chat, 2026-11-25 13:46 MST)",
-   "hold": null,
-   "buffer_post_ids": {},
-   "approval_request_row": "https://app.notion.com/p/42369a9b1cb98196a564cd730b084ca5",
-   "buffer": {
-    "instagram": "6b0749718e7e43ca693b1854",
-    "facebook": "6b0749727ef3c56ccf7a44d3"
-   },
-   "posted_at": "2026-11-27 11:30 HST (Buffer: FB sent 11:30:49, IG sent 11:31:31)"
-  },
-  {
-   "id": "w2_j03_byodplus",
-   "spec": "specs/week2/j03_byodplus.json",
-   "date": null,
-   "time": null,
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Parked: c04 now covers BYOD Plus. Reuse later or merge into battery payback post.",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_j04_fuel",
-   "spec": "specs/week2/j04_fuel.json",
-   "date": "2026-11-28",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "Thumbs-up reaction to the pictured corrected fuel carousel ask (Mason, phone DM, 2026-11-26 18:56 MST / 15:56 HST; verified and recorded by Instinct on request row https://app.notion.com/p/42469a9b1cb981748ffdc559a81c68a4). Covers renders at ff88998, Sat Nov 28 18:30 HST, IG + FB, existing caption unchanged.",
-   "hold": null,
-   "buffer_post_ids": {
-    "instagram": "6b0934611fd46e62e7234edb",
-    "facebook": "6b093462e94385a8fd846f81"
-   },
-   "approval_request_row": "https://app.notion.com/p/42469a9b1cb981748ffdc559a81c68a4",
-   "superseded_requests": [
-    "https://app.notion.com/p/42469a9b1cb98130b61bfc349dfb2f8e"
-   ],
-   "revision_note": "2026-11-26 09:47 HST: source correction from Instinct main applied (HPR Nov 12 2026 lag cite, ECRC wording). Re-sent for approval.",
-   "approved_commit": "ff8899857d4a2e52b0b6f7f56c5dd71bed800b46",
-   "queued_images_commit": "e3ae118cb0a346ee81963055eb1c3ac6e7543071",
-   "queued_note": "2026-11-26 21:42 HST: final renders byte-identical to approved drafts (spec unchanged since ff88998); scheduled Sat 2026-11-28 18:30 HST, IG + FB.",
-   "posted_at": "2026-11-28 18:30 HST (Buffer: FB sent 18:30:29, IG sent 18:31:07)"
-  },
-  {
-   "id": "w2_n01_32club",
-   "spec": "specs/week2/n01_32club.json",
-   "date": "2026-11-29",
-   "time": "11:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Not drafted yet (marketing chat).",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_n02_quotes",
-   "spec": "specs/week2/n02_quotes.json",
-   "date": "2026-11-30",
-   "time": "18:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Not drafted yet (marketing chat).",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_n03_contract",
-   "spec": "specs/week2/n03_contract.json",
-   "date": "2026-12-01",
-   "time": "11:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Not drafted yet (marketing chat). Research done.",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_j05_programs",
-   "spec": "specs/week2/j05_programs.json",
-   "date": "2026-12-02",
-   "time": "18:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Research back (Instinct, Nov 22, row https://app.notion.com/p/42069a9b1cb981d3826ef49c57f456b1). Not drafted yet (marketing chat).",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_n04_lease",
-   "spec": "specs/week2/n04_lease.json",
-   "date": "2026-12-03",
-   "time": "11:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Research back (Instinct, Nov 22, row https://app.notion.com/p/42069a9b1cb981bd81cac6abaae97749). Not drafted yet (marketing chat). 48E lease credit flagged unverified.",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "w2_n05_battery_payback",
-   "spec": "specs/week2/n05_battery_payback.json",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "status": "draft",
-   "approved_by": null,
-   "hold": "Not drafted yet (marketing chat). Battery cost research done.",
-   "buffer_post_ids": {},
-   "approval_request_row": null
-  },
-  {
-   "id": "r_c01_5to9",
-   "format": "reel",
-   "from": "w1_c01_5to9",
-   "video": "rendered/reels/w1_c01_5to9_reel.mp4",
-   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "buffer": {
-    "instagram": "6b1224bcbc85def9b19d288a",
-    "facebook": "6b1224bc87adb08dd0b77cce"
-   },
-   "sent": {
-    "instagram": "2026-12-05T04:31:27Z",
-    "facebook": "2026-12-05T04:30:38Z"
-   }
-  },
-  {
-   "id": "r_c05_minbill",
-   "format": "reel",
-   "from": "w1_c05_minbill",
-   "video": "rendered/reels/w1_c05_minbill_reel.mp4",
-   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
-   "date": "2026-12-05",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "buffer": {
-    "instagram": "6b1224d25d26d3b54cf74714",
-    "facebook": "6b1224d3714919c4a85d343d"
-   },
-   "sent": {
-    "instagram": "2026-12-06T04:31:02Z",
-    "facebook": "2026-12-06T04:30:33Z"
-   }
-  },
-  {
-   "id": "r_j02_kwkwh",
-   "format": "reel",
-   "from": "w1_j02_kwkwh",
-   "video": "rendered/reels/w1_j02_kwkwh_reel.mp4",
-   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
-   "date": "2026-12-06",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "buffer": {
-    "instagram": "6b1224d45d26d3b54cf7475e",
-    "facebook": "6b1224d4714919c4a85d3481"
-   },
-   "posted_at": "2026-12-06 18:30 HST (Buffer: FB sent 18:30:43, IG sent 18:31:27)"
-  },
-  {
-   "id": "r_c03_billguess",
-   "format": "reel",
-   "from": "w1_c03_billguess",
-   "video": "rendered/reels/w1_c03_billguess_reel.mp4",
-   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "status": "posted",
-   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "buffer": {
-    "instagram": "6b1224d55d26d3b54cf747a7",
-    "facebook": "6b1224d65d26d3b54cf747db"
-   },
-   "posted_at": "2026-12-07 18:30 HST (Buffer: FB sent 18:30:37, IG sent 18:31:04)"
-  },
-  {
-   "id": "r_j04_fuel",
-   "format": "reel",
-   "from": "w2_j04_fuel",
-   "video": "rendered/reels/w2_j04_fuel_reel.mp4",
-   "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "status": "queued",
-   "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
-   "buffer": {
-    "instagram": "6b14ec0f917a597feb8c8362",
-    "facebook": "6b14ec0f6f7991d6c5139f03"
-   }
-  }
- ]
+  "image_url_base": "https://raw.githubusercontent.com/MFA-13/sst-media/main/",
+  "posts": [
+    {
+      "id": "w1_c01_5to9",
+      "spec": "specs/week1/c01_5to9.json",
+      "date": "2026-11-21",
+      "time": "11:30",
+      "status": "posted",
+      "approved_by": "\"c01 approved.\" (Mason, canvas comment in the marketing chat, 2026-11-21 00:04 HST)",
+      "hold": null,
+      "buffer_post_ids": {
+        "instagram": "6b016ccdd9cbb430a1392aa7",
+        "facebook": "6b016cd65e993799d86c1a6d"
+      },
+      "approval_request_row": null,
+      "superseded_requests": [
+        "https://app.notion.com/p/41e69a9b1cb981b5868fee233aa8f876"
+      ],
+      "posted_at": "2026-11-21 11:30 HST (Buffer: IG + FB sent)"
+    },
+    {
+      "id": "w1_c02_door",
+      "spec": "specs/week1/c02_door.json",
+      "date": "2026-11-22",
+      "time": "18:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Waiting on hook photo from Instinct (optional; Mason wants it).",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w1_c05_minbill",
+      "spec": "specs/week1/c05_minbill.json",
+      "date": "2026-11-23",
+      "time": "11:30",
+      "status": "posted",
+      "approved_by": "\"Get rid of “exceptions exist” sentence, and then it’s confirmed.\" + \"Good caption\" (Mason, texts to Instinct recorded on request row, 2026-11-22 02:26 HST). Edit applied 2026-11-22 09:50 HST: slide 6 sub now only \"Size for your usage and your program, not a zero-bill promise.\" No other changes.",
+      "hold": null,
+      "buffer_post_ids": {
+        "instagram": "6b0345d5d864a01105ee0b68",
+        "facebook": "6b0345d5c72676f5e955edf2"
+      },
+      "approval_request_row": null,
+      "superseded_requests": [
+        "https://app.notion.com/p/41f69a9b1cb9812289a1e8dd4a5fa41e",
+        "https://app.notion.com/p/41f69a9b1cb98193aca0fefa61fb9992",
+        "https://app.notion.com/p/42069a9b1cb981a6b3affc9d03856d20"
+      ],
+      "queued_images_commit": "40992144e12419dcf1ccd9db79e4401e0d2d0e65",
+      "posted_at": "2026-11-23 11:30 HST (Buffer: IG + FB sent)"
+    },
+    {
+      "id": "w1_c04_battery",
+      "spec": "specs/week1/c04_battery.json",
+      "date": "2026-11-24",
+      "time": "18:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "NOT APPROVED (Mason, Nov 22 10:07 HST, recorded by Instinct on request row). Needs sourced revisions before a new approval request: slide 4 explicit Rule 33/BYOD Plus monthly-credit math + NEM vs NEM Plus eligibility from official text; slide 5 house-first vs grid-first claim verified against official Rule 33 text; slide 6 plainer wording. Row handed to the manager (Hand to Claude). Clear this hold only once the spec is revised with sources.",
+      "buffer_post_ids": {},
+      "approval_request_row": null,
+      "superseded_requests": [
+        "https://app.notion.com/p/42069a9b1cb98162972de7742ffc3d5b",
+        "https://app.notion.com/p/42069a9b1cb981d58653cfd27ec38e74"
+      ]
+    },
+    {
+      "id": "w1_j01_trueup",
+      "spec": "specs/week1/j01_trueup.json",
+      "date": "2026-11-25",
+      "time": "11:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Held before reaching Mason (Instinct main, Nov 22 16:56 HST, on request row): needs an official-source check of the hook's credit-expiry claim and slide 4's reset against program scope (export vs battery/BYOD Plus credit banks), plus annual timing / reconciliation bill credit. Handed to the manager (Hand to Claude). NOT approved. Clear only once the spec is checked/revised with official sources; then send a fresh approval request.",
+      "buffer_post_ids": {},
+      "approval_request_row": null,
+      "superseded_requests": [
+        "https://app.notion.com/p/42169a9b1cb981c0afd9d4c4661de5a6"
+      ]
+    },
+    {
+      "id": "w1_j02_kwkwh",
+      "spec": "specs/week1/j02_kwkwh.json",
+      "date": "2026-11-26",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"Both of those posts look good, and they're approved. Yeah. Get them scheduled and posted up.\" (Mason, marketing chat, 2026-11-25 13:46 MST) + \"Good to go.\" (Mason, phone DM to Instinct, 2026-11-26 16:16 HST, re-confirming the 8048c66 driving version for Thu 18:30; recorded on request row)",
+      "hold": null,
+      "buffer_post_ids": {},
+      "approval_request_row": "https://app.notion.com/p/42269a9b1cb9819ab8b3cecca98713fd",
+      "superseded_requests": [
+        "https://app.notion.com/p/42269a9b1cb981b99aefcaf3916c7fcb"
+      ],
+      "revision_note": "2026-11-24 09:41 HST: Mason asked for faucet change (not approved). Slide 2 sub + illo label revised; slide 4 scoped to home bill. Re-sent for approval.",
+      "buffer": {
+        "instagram": "6b074970209be591e2df6943",
+        "facebook": "6b074971b39ac731b6fc990d"
+      },
+      "posted_at": "2026-11-26 18:30 HST (Buffer: FB sent 18:30:19, IG sent 18:31:03)"
+    },
+    {
+      "id": "w1_c03_billguess",
+      "spec": "specs/week1/c03_billguess.json",
+      "date": "2026-11-27",
+      "time": "11:30",
+      "status": "posted",
+      "approved_by": "\"Both of those posts look good, and they're approved. Yeah. Get them scheduled and posted up.\" (Mason, marketing chat, 2026-11-25 13:46 MST)",
+      "hold": null,
+      "buffer_post_ids": {},
+      "approval_request_row": "https://app.notion.com/p/42369a9b1cb98196a564cd730b084ca5",
+      "buffer": {
+        "instagram": "6b0749718e7e43ca693b1854",
+        "facebook": "6b0749727ef3c56ccf7a44d3"
+      },
+      "posted_at": "2026-11-27 11:30 HST (Buffer: FB sent 11:30:49, IG sent 11:31:31)"
+    },
+    {
+      "id": "w2_j03_byodplus",
+      "spec": "specs/week2/j03_byodplus.json",
+      "date": null,
+      "time": null,
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Parked: c04 now covers BYOD Plus. Reuse later or merge into battery payback post.",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_j04_fuel",
+      "spec": "specs/week2/j04_fuel.json",
+      "date": "2026-11-28",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "Thumbs-up reaction to the pictured corrected fuel carousel ask (Mason, phone DM, 2026-11-26 18:56 MST / 15:56 HST; verified and recorded by Instinct on request row https://app.notion.com/p/42469a9b1cb981748ffdc559a81c68a4). Covers renders at ff88998, Sat Nov 28 18:30 HST, IG + FB, existing caption unchanged.",
+      "hold": null,
+      "buffer_post_ids": {
+        "instagram": "6b0934611fd46e62e7234edb",
+        "facebook": "6b093462e94385a8fd846f81"
+      },
+      "approval_request_row": "https://app.notion.com/p/42469a9b1cb981748ffdc559a81c68a4",
+      "superseded_requests": [
+        "https://app.notion.com/p/42469a9b1cb98130b61bfc349dfb2f8e"
+      ],
+      "revision_note": "2026-11-26 09:47 HST: source correction from Instinct main applied (HPR Nov 12 2026 lag cite, ECRC wording). Re-sent for approval.",
+      "approved_commit": "ff8899857d4a2e52b0b6f7f56c5dd71bed800b46",
+      "queued_images_commit": "e3ae118cb0a346ee81963055eb1c3ac6e7543071",
+      "queued_note": "2026-11-26 21:42 HST: final renders byte-identical to approved drafts (spec unchanged since ff88998); scheduled Sat 2026-11-28 18:30 HST, IG + FB.",
+      "posted_at": "2026-11-28 18:30 HST (Buffer: FB sent 18:30:29, IG sent 18:31:07)"
+    },
+    {
+      "id": "w2_n01_32club",
+      "spec": "specs/week2/n01_32club.json",
+      "date": "2026-11-29",
+      "time": "11:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Not drafted yet (marketing chat).",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_n02_quotes",
+      "spec": "specs/week2/n02_quotes.json",
+      "date": "2026-11-30",
+      "time": "18:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Not drafted yet (marketing chat).",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_n03_contract",
+      "spec": "specs/week2/n03_contract.json",
+      "date": "2026-12-01",
+      "time": "11:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Not drafted yet (marketing chat). Research done.",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_j05_programs",
+      "spec": "specs/week2/j05_programs.json",
+      "date": "2026-12-02",
+      "time": "18:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Research back (Instinct, Nov 22, row https://app.notion.com/p/42069a9b1cb981d3826ef49c57f456b1). Not drafted yet (marketing chat).",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_n04_lease",
+      "spec": "specs/week2/n04_lease.json",
+      "date": "2026-12-03",
+      "time": "11:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Research back (Instinct, Nov 22, row https://app.notion.com/p/42069a9b1cb981bd81cac6abaae97749). Not drafted yet (marketing chat). 48E lease credit flagged unverified.",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "w2_n05_battery_payback",
+      "spec": "specs/week2/n05_battery_payback.json",
+      "date": "2026-12-04",
+      "time": "18:30",
+      "status": "draft",
+      "approved_by": null,
+      "hold": "Not drafted yet (marketing chat). Battery cost research done.",
+      "buffer_post_ids": {},
+      "approval_request_row": null
+    },
+    {
+      "id": "r_c01_5to9",
+      "format": "reel",
+      "from": "w1_c01_5to9",
+      "video": "rendered/reels/w1_c01_5to9_reel.mp4",
+      "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+      "date": "2026-12-04",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+      "buffer": {
+        "instagram": "6b1224bcbc85def9b19d288a",
+        "facebook": "6b1224bc87adb08dd0b77cce"
+      },
+      "sent": {
+        "instagram": "2026-12-05T04:31:27Z",
+        "facebook": "2026-12-05T04:30:38Z"
+      }
+    },
+    {
+      "id": "r_c05_minbill",
+      "format": "reel",
+      "from": "w1_c05_minbill",
+      "video": "rendered/reels/w1_c05_minbill_reel.mp4",
+      "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+      "buffer": {
+        "instagram": "6b1224d25d26d3b54cf74714",
+        "facebook": "6b1224d3714919c4a85d343d"
+      },
+      "sent": {
+        "instagram": "2026-12-06T04:31:02Z",
+        "facebook": "2026-12-06T04:30:33Z"
+      }
+    },
+    {
+      "id": "r_j02_kwkwh",
+      "format": "reel",
+      "from": "w1_j02_kwkwh",
+      "video": "rendered/reels/w1_j02_kwkwh_reel.mp4",
+      "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+      "buffer": {
+        "instagram": "6b1224d45d26d3b54cf7475e",
+        "facebook": "6b1224d4714919c4a85d3481"
+      },
+      "posted_at": "2026-12-06 18:30 HST (Buffer: FB sent 18:30:43, IG sent 18:31:27)"
+    },
+    {
+      "id": "r_c03_billguess",
+      "format": "reel",
+      "from": "w1_c03_billguess",
+      "video": "rendered/reels/w1_c03_billguess_reel.mp4",
+      "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+      "date": "2026-12-07",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+      "buffer": {
+        "instagram": "6b1224d55d26d3b54cf747a7",
+        "facebook": "6b1224d65d26d3b54cf747db"
+      },
+      "posted_at": "2026-12-07 18:30 HST (Buffer: FB sent 18:30:37, IG sent 18:31:04)"
+    },
+    {
+      "id": "r_j04_fuel",
+      "format": "reel",
+      "from": "w2_j04_fuel",
+      "video": "rendered/reels/w2_j04_fuel_reel.mp4",
+      "commit": "c4ec71ef85b03aa58e335f9a64cf76fcb40410e1",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "status": "posted",
+      "approved_by": "\"approved for all of them, let's start getting them out there.\" (Mason, marketing chat, 2026-12-03 16:25 HST)",
+      "buffer": {
+        "instagram": "6b14ec0f917a597feb8c8362",
+        "facebook": "6b14ec0f6f7991d6c5139f03"
+      },
+      "posted_at": "2026-12-08 18:30 HST (Buffer: FB sent 18:30:51, IG sent 18:31:26)"
+    }
+  ]
 }
